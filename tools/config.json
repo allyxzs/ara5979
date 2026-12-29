@@ -1,0 +1,33 @@
+{
+ "n": 5979,
+ "name": "Fences, Roads & Improvements Curator",
+ "function": "Organizer for rural building materials",
+ "palette": "#8be9fd",
+ "layout": "field",
+ "port": 59790,
+ "defaults": [
+  60.0,
+  15.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  45.0,
+  7.5,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (fence and road tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 30 v64 M60 22 v72 M98 30 v64 M14 48 h92 M14 74 h92\" stroke=\"#8be9fd\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
