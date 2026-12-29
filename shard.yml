@@ -1,0 +1,10 @@
+name: ara5979
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fences, Roads & Improvements Curator — Organizer for rural building materials (ARA 5979, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5979:
+    main: src/main.cr
